@@ -5,10 +5,7 @@
     {{ $paginator := .Paginate (.Pages) 1 }}
     {{ partial "pagination.html" . }}
     {{ range $paginator.Pages }}
-    <div class="textstats">
-        <span class="wordcount">~{{ .FuzzyWordCount }} words</span>
-        <span class="readingtime">~{{ .ReadingTime }} minutes</span>
-    </div>
+    {{ partial "textstats.html" . }}
     {{ .Content }}
     {{end}}
     {{ partial "pagination.html" . }}
