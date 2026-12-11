@@ -184,6 +184,17 @@ main {
     }
 
     // Footnotes moved to _modal.scss
+    .textstats {
+        width: 100%;
+        text-align: center;
+        opacity: 0.5;
+        font-size: 66%;
+
+        span {
+            padding: 0 1rem;
+        }
+    }
+
     .cw {
         border: 2px dotted red;
         font-size: 14pt;

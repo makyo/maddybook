@@ -5,6 +5,7 @@
     {{ $paginator := .Paginate (.Pages) 1 }}
     {{ partial "pagination.html" . }}
     {{ range $paginator.Pages }}
+    {{ partial "textstats.html" . }}
     {{ .Content }}
     {{end}}
     {{ partial "pagination.html" . }}
